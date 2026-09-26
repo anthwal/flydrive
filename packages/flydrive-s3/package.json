@@ -1,6 +1,6 @@
 {
   "name": "@anthwal/flydrive-s3",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "AWS S3 driver for @anthwal/flydrive",
   "homepage": "https://github.com/anthwal/flydrive#readme",
   "license": "MIT",
