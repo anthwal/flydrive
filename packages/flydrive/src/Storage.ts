@@ -159,6 +159,7 @@ export default abstract class Storage {
   put(
     location: string,
     content: Buffer | NodeJS.ReadableStream | string,
+    mimeType?: string,
   ): Promise<Response> {
     throw new MethodNotSupported('put', this.constructor.name);
   }
