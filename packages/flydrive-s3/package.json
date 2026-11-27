@@ -1,6 +1,6 @@
 {
   "name": "@anthwal/flydrive-s3",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "AWS S3 driver for @anthwal/flydrive",
   "homepage": "https://github.com/anthwal/flydrive#readme",
   "license": "MIT",
@@ -42,10 +42,10 @@
     "@aws-sdk/s3-request-presigner": "^3.782.0"
   },
   "peerDependencies": {
-    "@anthwal/flydrive": "^1.2.1"
+    "@anthwal/flydrive": "^1.2.3"
   },
   "devDependencies": {
-    "@anthwal/flydrive": "^1.2.1",
+    "@anthwal/flydrive": "^1.2.3",
     "@types/fs-extra": "^9.0.7",
     "@types/node": "^22.14.0",
     "fs-extra": "^9.1.0"

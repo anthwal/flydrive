@@ -276,6 +276,7 @@ export class AmazonWebServicesS3Storage extends Storage {
   public async put(
     location: string,
     content: Buffer | NodeJS.ReadableStream | Readable | string,
+    mimeType?: string,
   ): Promise<Response> {
     try {
       const newContent =
@@ -287,6 +288,8 @@ export class AmazonWebServicesS3Storage extends Storage {
         Key: location,
         Body: newContent,
         Bucket: this.$bucket,
+        ContentType: mimeType,
+
       });
       const result = await this.$driver.send(command);
       return { raw: result };
